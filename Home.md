@@ -8,7 +8,7 @@ Actualmente nos dedicamos a desarrollar una aplicación web que brinde el servic
 * Sophia Aristizabal
    
   > Foto:
-     >>![](https://github.com/Nidhood/PROYECTO_FUNDAMENTOS_DE_SOFTWARE/blob/main/assests/Photo_3.png)
+     >>![](https://github.com/Nidhood/Ponti-reparte/blob/main/assests/Photo_3.png)
 
   > Biografia:
      >>Tengo 19 años y actualmente estudio ingeniería de sistemas y economía en la Universidad Javeriana. Me gustan mucho las humanidades, el dibujo y practicar atletismo. Mis principales habilidades son el liderazgo, la creatividad y el razonamiento crítico.
@@ -23,7 +23,7 @@ Actualmente nos dedicamos a desarrollar una aplicación web que brinde el servic
 * Juan Miguel Zuluaga
    
   > Foto:
-     >>![](https://github.com/Nidhood/PROYECTO_FUNDAMENTOS_DE_SOFTWARE/blob/main/assests/Photo_1.png)
+     >>![](https://github.com/Nidhood/Ponti-reparte/blob/main/assests/Photo_1.png)
 
   > Biografia:
      >>Nací el 8 de noviembre del 2002 en Bogotá Colombia. Dentro de mis aficiones lo que más me gusta es jugar videojuegos, hacer ejercicio, salir a bailar, jugar ajedrez, y practicar diferentes deportes especialmente los de contacto. Actualmente estoy en quinto semestre de ingeniería de sistemas. Considero que soy una persona amable, sociable, creativa y que tengo cualidades de liderazgo.
@@ -37,7 +37,7 @@ Actualmente nos dedicamos a desarrollar una aplicación web que brinde el servic
 * Isaac Janica
    
   > Foto:
-     >>![](https://github.com/Nidhood/PROYECTO_FUNDAMENTOS_DE_SOFTWARE/blob/main/assests/Photo_2.png)
+     >>![](https://github.com/Nidhood/Ponti-reparte/blob/main/assests/Photo_2.png)
 
   > Biografia:
      >>Tengo 20 años, estoy cursando cuarto semestre de Ciencia de Datos e Ingeniería de Sistemas en la Pontificia Universidad Javeriana. Soy Inductor ( por eso el chaleco en la foto) de la carrera de Ciencia de datos, me interesa la Ingeniería de Datos y actualmente estoy en el grupo de Programación competitiva de la Universidad.
@@ -53,8 +53,7 @@ Por último, como SCRUM master tengo la función de ser un facilitador que ayude
 * Andres Felipe Vaca
    
   > Foto:
-     >>![](https://github.com/Nidhood/PROYECTO_FUNDAMENTOS_DE_SOFTWARE/blob/main/assests/Photo_4.png)
-
+     >>![](https://github.com/Nidhood/Ponti-reparte/blob/main/assests/Photo_4.png)
 
   > Biografia:
      >>  (10 de enero de 2003) Bogotá, Colombia. Estudio Ingeniería de sistemas en la universidad Javeriana, Me siento apasionado por la innovación y me considero una persona curiosa por aprender nuevas cosas.
@@ -68,7 +67,7 @@ Por último, como SCRUM master tengo la función de ser un facilitador que ayude
 * Ivan Dario Orozco Ibañez
    
   > Foto: 
-     >> ![](https://github.com/Nidhood/PROYECTO_FUNDAMENTOS_DE_SOFTWARE/blob/main/assests/Photo_5.png) 
+     >>![](https://github.com/Nidhood/Ponti-reparte/blob/main/assests/Photo_5.png)
 
   > Biografia: 
      >>Nací el 23 de Junio del 2002 en Tunja - Boyacá, me gustan los retos, leer libros y me apasiona el mundo de la robótica. Actualmente estudio Ingeniería de Sistemas con doble titulación en ingeniería electrónica.#
